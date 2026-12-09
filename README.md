@@ -3,6 +3,14 @@
 Hi! I'm Shubhamangala K, and this repository is where I document my Azure learning.
 For each topic, I cover what it is, its key features, and hands-on labs to see it working.
 
+## 📚 Topics
+
+| # | Topic | Notes | Labs | Status |
+|---|-------|-------|------|--------|
+| 1 | Azure Firewall | [Read](azure-firewall/) | [Labs](azure-firewall/labs/) | 🟡 In progress |
+
+**Status:** ✅ Done · 🟡 In progress · ⬜ Planned
+
 ## 🗂️ How each topic is organized
 
 - **What it is** – a simple explanation
