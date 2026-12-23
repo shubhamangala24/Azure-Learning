@@ -58,7 +58,10 @@ central, advanced control.
   (at least /26)
 - It needs a **public IP** address
 - It's billed per hour even when idle, so **delete lab resources** after practice,
-  or **stop (deallocate) it with Azure PowerShell**
+  or **stop (deallocate) it with Azure PowerShell using below command**
+    "$azfw = Get-AzFirewall -Name "FW-Name" -ResourceGroupName "RG-Name"
+    $azfw.Deallocate()
+    Set-AzFirewall -AzureFirewall $azfw"
 
 ## 📖 References
 - [What is Azure Firewall? – Microsoft Learn](https://learn.microsoft.com/azure/firewall/overview)
