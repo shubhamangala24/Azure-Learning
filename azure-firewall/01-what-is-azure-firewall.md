@@ -8,7 +8,7 @@ the traffic going **in** and **out**.
   so if traffic goes out, the reply is automatically allowed back in
 - Inspects both **E-W** (between Azure VNets / on-premises) and **N-S**
   (to and from the internet) traffic
-- **Built-in high availability** and **autoscaling** (Standard & Premium)
+- **Built-in high availability** (all SKUs) and **autoscaling** (Standard & Premium)
 - Provides **L3–L7 filtering** with threat intelligence
 
 ## Simple analogy
@@ -17,12 +17,12 @@ at the entrance**: every visitor (traffic) is checked against a list of rules
 before being allowed in or out.
 
 ## Why use it?
-## Why use it?
 - Control which traffic is **allowed or denied** (L3–L7 filtering):
   - **L3 (Network)** – filters by IP address and protocol. Eg: allow/block an IP, block ICMP
   - **L4 (Transport)** – filters by port and TCP/UDP. Eg: allow only 443
-  - **L7 (Application)** – filters by FQDN (`www.google.com`) and web categories
-    (eg: block social media). Full URL filtering (`www.google.com/news`) needs **Premium**
+  - **L7 (Application)** – filters by domain name (FQDN), eg `www.google.com`,
+    and by web categories (eg: block social media).
+    Full URL filtering, eg `www.google.com/news`, needs **Premium**
 - Block known **malicious IPs and domains** using Microsoft threat intelligence
 - **Log** all traffic for monitoring and troubleshooting
 - **Fully managed**: no VMs to patch, high availability is built in
@@ -32,15 +32,18 @@ Usually in a **hub VNet** (hub-and-spoke design). Other VNets (spokes) send thei
 traffic through the firewall using **route tables (UDRs)** that point to the
 firewall's private IP.
 
-Internet ⇄ Azure Firewall (Hub VNet) ⇄ Spoke VNets (VMs, apps)
+```text
+Internet  ⇄  Azure Firewall (Hub VNet)  ⇄  Spoke VNets (VMs, apps)
+```
 
 ## SKUs (quick view)
-- **Basic**: for small businesses, lower throughput, fewer features
-- **Standard**: L3–L7 filtering and threat intelligence; good for most workloads
-- **Premium**: adds advanced protection like IDPS and TLS inspection; for
-  sensitive/regulated environments
+| SKU | Best for | Key point |
+|---|---|---|
+| **Basic** | Small businesses | Lower throughput, fewer features |
+| **Standard** | Most workloads | L3–L7 filtering and threat intelligence |
+| **Premium** | Sensitive / regulated environments | Adds IDPS and TLS inspection |
 
-➡️ Detailed comparison in [03-sku-comparison.md](03-sku-comparison.md)
+➡️ Detailed comparison in [03 - SKU Comparison](03-sku-comparison.md)
 
 ## Azure Firewall vs NSG
 | | NSG | Azure Firewall |
