@@ -1,4 +1,6 @@
 # 🔥 What is Azure Firewall?
+ 
+➡️ Next: [02 - Features](02-features.md)
 
 ## In one line
 Azure Firewall is a **managed, cloud-based firewall** from Microsoft that protects
