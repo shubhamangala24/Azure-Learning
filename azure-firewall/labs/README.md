@@ -33,7 +33,7 @@ The environment below is already in place.
 | # | Lab | What you'll prove | SKU |
 |---|---|---|---|
 | 01 | [DNAT rules](lab-01-dnat-rules.md) | RDP to a private VM through the firewall's public IP | All |
-| 02 | Network rules | Allow on-prem → spoke traffic by IP, port and protocol | All |
+| 02 | [Network rules](lab-02-network-rules.md) | Allow on-prem ⇄ spoke traffic over VPN, through the firewall | All |
 | 03 | Application rules | Allow `www.google.com`, everything else blocked | All |
 | 04 | Web categories | Block a whole category (e.g. gambling) | Standard+ |
 | 05 | Threat intelligence | Block a known malicious domain | Deny: Standard+ |
@@ -42,4 +42,3 @@ The environment below is already in place.
 | 08 | IDPS | Firewall detects and blocks an attack pattern | Premium |
 
 ---
- 
