@@ -34,10 +34,10 @@ The environment below is already in place.
 |---|---|---|---|
 | 01 | [DNAT rules](lab-01-dnat-rules.md) | RDP to a private VM through the firewall's public IP | All |
 | 02 | [Network rules](lab-02-network-rules.md) | Allow on-prem ⇄ spoke traffic over VPN, through the firewall | All |
-| 03 | Application rules | Allow `www.google.com`, everything else blocked | All |
-| 04 | Web categories | Block a whole category (e.g. gambling) | Standard+ |
-| 05 | Threat intelligence | Block a known malicious domain | Deny: Standard+ |
-| 06 | DNS proxy | VM uses the firewall for DNS; see DNS logs | Standard+ |
+| 03 | [Application rules](lab-03-application-rules.md) | Allow `*.microsoft.com`, everything else blocked | All |
+| 04 | [Web categories](lab-04-web-categories.md) | Block a whole category (Social networking) | Standard+ |
+| 05 | [Threat intelligence](lab-05-threat-intelligence.md) | Block a known malicious domain | Deny: Standard+ |
+| 06 | [DNS proxy](lab-06-dns-proxy.md) | VM uses the firewall for DNS; see DNS logs | Standard+ |
 | 07 | TLS inspection | Firewall decrypts HTTPS and filters by full URL | Premium |
 | 08 | IDPS | Firewall detects and blocks an attack pattern | Premium |
 
