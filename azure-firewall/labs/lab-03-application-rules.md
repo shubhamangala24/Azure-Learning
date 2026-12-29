@@ -36,6 +36,19 @@ Firewall Policy `hub-fwp` → **Application rules** → **Add a rule collection*
 
 ---
 
+## Step 3 - Check the logs
+
+Log Analytics workspace → **Logs** → run `AZFWApplicationRule`
+
+| Fqdn | Action | Rule | Reason |
+|---|---|---|---|
+| `www.microsoft.com` | ✅ Allow | `allow-microsoft` | Matched the rule |
+| `www.google.com` | ❌ Deny | none | No rule matched, so default action (deny) |
+
+![Application rule logs](../images/lab03-logs.png)
+
+---
+
 ## ⚠️ Common issue
 
 `curl.exe https://ifconfig.me` failed with `CRYPT_E_REVOCATION_OFFLINE`, even with an allow rule.
