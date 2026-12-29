@@ -49,8 +49,11 @@ nslookup www.bing.com
 
 ## 📝 What I learned
 
+## 📝 What I learned
+
 - DNS proxy makes the firewall the **DNS server** for the VNets that point to it
-- VMs and the firewall get the **same answer**, so FQDNs in network rules work reliably
-- No rule is needed: the VM talks **to** the firewall, not through it
-- `168.63.129.16` is Azure's built-in DNS; the firewall still uses it behind the scenes
+- No firewall rule is needed, because the VM is sending its DNS questions **to the firewall itself**, not to something behind it
+- In this lab, the firewall forwards queries to `168.63.129.16`, Azure's built-in DNS
+- Have your own DNS server (e.g. a domain controller)? Add its **private IP** under
+  **Custom** DNS servers in the firewall policy, and the firewall forwards queries there instead
 - Needs **Standard or Premium**
