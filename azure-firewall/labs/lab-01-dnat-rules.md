@@ -6,14 +6,23 @@
 
 ---
 
-## 🎯 Scenario
-
+## 🎯 How it works
+ 
 ```text
 My laptop  ── RDP ──►  Firewall public IP :5000  ── DNAT ──►  spoke-vm 10.10.20.4 :3389
 ```
-
+ 
 ✅ I connect only to the **firewall's public IP**. The VM's **private IP stays hidden**.
-
+ 
+- Users connect to the **firewall's public IP**, not the VM
+- The DNAT rule swaps the destination to the VM's **private IP** (and port); replies go back through the firewall
+ 
+**Why it's useful:**
+ 
+- VMs need **no public IP**, so attackers can't reach them directly
+- One place to **control and log** all inbound access
+- One public IP can serve **many VMs**, using different ports
+ 
 ---
 
 ## Step 1 - Create the DNAT rule
