@@ -6,6 +6,19 @@
 
 ---
 
+## 🎯 How it works
+ 
+- Microsoft keeps a constantly updated list of **known malicious IPs and domains**
+- The firewall checks traffic against it **before all rules**, then alerts or blocks
+ 
+**Why it's useful:**
+ 
+- Blocks known threats **automatically**, with no rules to write
+- Catches a **compromised VM** trying to contact an attacker's server
+- Microsoft **updates the list** for you
+ 
+---
+
 ## Step 1 - Turn on blocking
 
 Firewall Policy `hub-fwp` → **Threat Intelligence** → mode: **Alert and deny** → **Save**
