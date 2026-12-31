@@ -6,13 +6,22 @@
 
 ---
 
-## 🎯 Scenario
-
+## 🎯 How it works
+ 
 `spoke-vm` can browse the internet, but **social networking sites are blocked**.
-
+ 
 > 💡 Without an "allow" rule, everything is already denied by default. So we add
 > **block category first**, then **allow the rest**, like a real company setup.
-
+ 
+- Microsoft groups websites into **categories** (social networking, gambling...)
+- A rule uses the **category** instead of site names; the firewall looks up each site's category
+ 
+**Why it's useful:**
+ 
+- Block **thousands of sites** with one rule
+- New sites are **categorised automatically**; no list to maintain
+- Easy way to enforce a **company browsing policy**
+ 
 ---
 
 ## Step 1 - Create the rules
