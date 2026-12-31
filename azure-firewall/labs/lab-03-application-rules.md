@@ -6,6 +6,19 @@
 
 ---
 
+## 🎯 How it works
+ 
+- The firewall reads the **website name** (for HTTPS, without decrypting)
+- Name matches a rule → allowed; no match → **denied**. Outbound traffic leaves with the firewall's public IP (SNAT)
+ 
+**Why it's useful:**
+ 
+- Servers reach **only the sites they need** ; everything else is blocked
+- Rules use **names**, so they keep working when a site's IPs change
+- Wildcards like `*.microsoft.com` cover a whole domain in one rule
+ 
+---
+
 ## Step 1 - Create the application rules
 
 Firewall Policy `hub-fwp` → **Application rules** → **Add a rule collection**
