@@ -6,6 +6,19 @@
 
 ---
 
+## 🎯 How it works
+ 
+- VMs send their DNS questions to the **firewall**
+- The firewall forwards them to Azure DNS (or your own DNS server) and returns the answer
+ 
+**Why it's useful:**
+ 
+- The VM and the firewall get the **same IP** for a name, so FQDN network rules work reliably
+- **One place** to see every DNS lookup in the logs
+- Change DNS settings **once**, for all VNets that use the firewall
+ 
+---
+
 ## Step 1 - Turn on DNS proxy
 
 Firewall Policy `hub-fwp` → **DNS** → **Enabled**
