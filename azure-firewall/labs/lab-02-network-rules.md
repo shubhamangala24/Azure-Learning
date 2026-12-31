@@ -7,18 +7,27 @@
 
 ---
 
-## 🎯 Scenario
-
+## 🎯 How it works
+ 
 ```text
 onprem-vm  ── VPN ──►  Azure Firewall  ── peering ──►  spoke-vm
 192.168.10.68          10.10.10.68                     10.10.20.4
 ```
-
+ 
 ✅ **No address translation:** the IPs stay the same; the firewall only **allows or denies**.
-
+ 
 > 💡 Route tables send traffic through the firewall in both directions (see [Lab environment](README.md)).
 > Windows blocks ping by default, so allow it on both VMs: `Enable-NetFirewallRule -Name FPS-ICMP4-ERQ-In`
-
+ 
+- The firewall checks **source IP, destination IP, port and protocol**
+- Route tables send the traffic through the firewall; the IPs **don't change**
+ 
+**Why it's useful:**
+ 
+- Controls traffic **between networks** (on-prem, hub, spokes), not just the internet
+- Allow **only** the IPs and ports needed; everything else is denied
+- One **central place** for rules and logs, instead of rules on every subnet
+ 
 ---
 
 ## Step 1 - Create the network rules
