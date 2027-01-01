@@ -38,7 +38,7 @@ The environment below is already in place.
 | 04 | [Web categories](lab-04-web-categories.md) | Block a whole category (Social networking) | Standard+ |
 | 05 | [Threat intelligence](lab-05-threat-intelligence.md) | Block a known malicious domain | Deny: Standard+ |
 | 06 | [DNS proxy](lab-06-dns-proxy.md) | VM uses the firewall for DNS; see DNS logs | Standard+ |
-| 07 | TLS inspection | Firewall decrypts HTTPS and filters by full URL | Premium |
-| 08 | IDPS | Firewall detects and blocks an attack pattern | Premium |
+| 07 | [TLS inspection](lab-07-tls-inspection.md) | Firewall decrypts HTTPS and sees the full URL | Premium |
+| 08 | [IDPS](lab-08-idps.md) | Firewall detects and blocks an attack pattern | Premium |
 
 ---
