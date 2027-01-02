@@ -7,7 +7,8 @@ For each topic, I cover what it is, its key features, and hands-on labs to see i
 
 | # | Topic | Notes | Labs | Status |
 |---|-------|-------|------|--------|
-| 1 | Azure Firewall | [Read](azure-firewall/) | [Labs](azure-firewall/labs/) | 🟡 In progress |
+| 1 | Azure Firewall | [Read](azure-firewall/) | [Labs](azure-firewall/labs/) | ✅ Done |
+| 2 | Virtual Network | [Read](virtual-network/) | [Labs](virtual-network/labs/) | ✅ Done |
 
 **Status:** ✅ Done · 🟡 In progress · ⬜ Planned
 
