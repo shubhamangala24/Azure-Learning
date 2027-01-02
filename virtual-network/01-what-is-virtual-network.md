@@ -6,7 +6,7 @@ A VNet is your own private network in Azure. It lets Azure resources communicate
 
 - **One region:** a VNet lives in one region, but covers all its availability zones
 - **Isolated:** two VNets cannot talk until you connect them
-- **Layer 3:** a VNet is a software-defined Layer 3 network in the cloud
+- **Layer 3:** a VNet works at the network layer, so it uses IP addresses to send traffic to the right place
 - **Free:** the VNet costs nothing; peering traffic, gateways and NAT Gateway are charged
 
 ## Building blocks
